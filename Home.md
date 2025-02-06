@@ -4,9 +4,13 @@ Welcome to the CodeQuest wiki!
 ## Start Here
 ### Controls
 W - Move Up
+
 A - Move Left
+
 S - Move Down
+
 D - Move Right
+
 Space - Interact
 ### NPCs
 #### Witch:
