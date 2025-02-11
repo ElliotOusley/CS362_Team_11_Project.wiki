@@ -26,8 +26,7 @@ Code Challenge Tablets can be found throughout the game world. Players can inter
 ### Locations
 #### Town:
 The Town is the player's main way to interact with NPCs and receive objectives.
-### The Forest:
-The Forest is the player's main way to interact with coding challenges. While exploring, the player may come across points of interest like code challenge tablets.
 #### The Forest:
+The Forest is the player's main way to interact with coding challenges. While exploring, the player may come across points of interest like code challenge tablets.
 ### Code Challenges
 Code challenges are the main mechanic of CodeQuest. The player can interact with NPCs to receive a coding challenge. These challenges involve moving blocks to put code together.
