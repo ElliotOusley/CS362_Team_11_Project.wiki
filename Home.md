@@ -14,9 +14,20 @@ D - Move Right
 E - Open Inventory
 
 Space - Interact
+
+
 ### NPCs
 #### Witch:
 #### Sign:
 The sign acts as a way to show the dialogue system. When the player interacts with the sign NPC,
 it displays a test message using the dialogue system
+#### Code Challenge Tablet
+Code Challenge Tablets can be found throughout the game world. Players can interact with them to receive a challenge. These can be located by their pulsing blue text
+### Locations
+#### Town:
+The Town is the player's main way to interact with NPCs and receive objectives.
+### The Forest:
+The Forest is the player's main way to interact with coding challenges. While exploring, the player may come across points of interest like code challenge tablets.
+#### The Forest:
 ### Code Challenges
+Code challenges are the main mechanic of CodeQuest. The player can interact with NPCs to receive a coding challenge. These challenges involve moving blocks to put code together.
