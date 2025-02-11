@@ -11,6 +11,8 @@ S - Move Down
 
 D - Move Right
 
+E - Open Inventory
+
 Space - Interact
 ### NPCs
 #### Witch:
