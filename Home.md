@@ -32,3 +32,8 @@ The Forest is the player's main way to interact with coding challenges. While ex
 Code challenges are the main mechanic of CodeQuest. The player can interact with NPCs to receive a coding challenge. These challenges involve moving blocks to put code together. Players have 3 tries to attempt to answer the challenge question correctly or else they will have to re-battle and solve the question again. Each player also gets 90 seconds along with the 3 attempts.
 
 Types of challenges: most challenges are multiple choice questions that are lines of code to debug in different languages or prompts the user to fill in the blank using a multiple choice question regarding a part of the code that may be missing. 
+
+### Future Updates
+-Additional NPCs and locations
+-Expanded coding challenges with new mechanics
+-Multiplayer collaboration on coding puzzles
